@@ -61,6 +61,7 @@ A typical HXML file to generate documentation may look like this:
 ```
 
 3. Generating HTML documentation using Dox
+----------------
 
 With the XML files in place, everything is ready for the Dox invocation. For this we have to tell it two main things:
 
