@@ -50,6 +50,7 @@ A typical HXML file to generate documentation may look like this:
 -D doc-gen
 --macro include('pack')
 --no-output
+--each
 
 --next
 -xml bin/neko.xml
