@@ -14,7 +14,7 @@ We will expand on each of these steps in this tutorial.
 
 A typical source code documentation may look like this:
 
-```
+```haxe
 /**
     This class serves as a documentation example.
 **/
