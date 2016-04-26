@@ -72,3 +72,31 @@ With the XML files in place, everything is ready for the Dox invocation. For thi
 Assuming our XML files from step 2 ended up in `bin` and we want to generate our output to `bin/pages`, the command would be `haxelib run dox -i bin -o bin/pages`.
 
 Dox has several command line arguments and prints its usage options by running `haxelib run dox` without any arguments.
+
+| Argument | description |
+|---|---|
+| `-o`, `--output-path` | Set the output path for generated pages |
+| `-i`, `--input-path` | Set the xml input path (file names correspond to platform names) |
+| `-t`, `--template-path` | Add template directory |
+| `-res`, `--resource-path` | Add a resource directory whose contents are copied to the output directory |
+| `-in`, `--include` | Add a path include filter |
+| `-ex`, `--exclude` | Add a path exclude filter |
+| `--title` | Set the page main title |
+| `--toplevel-package` | Set the package which serves as top-level |
+| `-theme` | Set the theme name or path |
+| `-D`, `--define` | Defines key = value |
+
+The `default` theme has some settings/defines:
+
+| Define | description |
+|---|---|
+| `-D version` | Sets the version of the documentation |
+| `-D source-path` | Sets the view-source button path, example: `https://github.com/HaxeFoundation/haxe/blob/development/std/` |
+
+## Custom theme creation
+Use the `-theme` to use a different theme. You can look at the [default theme](https://github.com/HaxeFoundation/dox/tree/master/themes/default) to see how to modify to your needs.
+
+If you want to use a custom setting/define in the theme:
+```
+<div ::cond api.isDefined("my_setting")::>This is my setting: ::api.getValue('my_setting')::</div>
+```
