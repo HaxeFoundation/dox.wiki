@@ -83,6 +83,7 @@ Dox has several command line arguments and prints its usage options by running `
 | `-ex`, `--exclude` | Add a path exclude filter |
 | `--title` | Set the page main title |
 | `--toplevel-package` | Set the package which serves as top-level |
+| `--no-markdown` | Disables the markdown rendering |
 | `-theme` | Set the theme name or path |
 | `-D`, `--define` | Defines key = value |
 
