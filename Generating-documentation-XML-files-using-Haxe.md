@@ -24,4 +24,6 @@ A typical HXML file to generate documentation may look like this:
 -swf dummy.swf
 ```
 
+---
+
 Continue reading: [[Generating HTML documentation using Dox]]
