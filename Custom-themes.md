@@ -17,6 +17,11 @@ A theme needs a config.json file, which can look like this:
 
 Use the `-theme` to use a different theme. You can look at the [default theme](https://github.com/HaxeFoundation/dox/tree/master/themes/default) to see how to modify to your needs. A theme can inherit from another theme, using `parentTheme`. This allows to overwrite specific templates of a parent theme. The [Haxe API documentation](http://api.haxe.org) uses this, check out [its theme files](https://github.com/HaxeFoundation/dox/tree/master/themes/haxe_api) how it is structured.
 
+Each theme can use resources like images/stylesheets/JavaScript files etc. By default these are placed in the "resources". When documentation is generated, the files are copied into the root folder of the output.
+To link correctly to a resource correctly, use the `config.rootPath` in the template like this:
+
+    <img src="::api.config.rootPath::images/myImage.jpg" />
+
 ## Editing templates
 
 All templates are .mtt files which are [templo](https://github.com/ncannasse/templo) templates. Templates contain expressions delimited by `:: ::` just like the [`haxe.Template`](https://haxe.org/manual/std-template.html) syntax.
