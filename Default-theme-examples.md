@@ -1,4 +1,4 @@
-The default theme has some [[defines|Commandline-arguments-overview#default-theme-settings]] to customize it to your needs. This page contains commandline examples and its output.
+The default theme has some [[arguments|Commandline-arguments-overview#default-theme-settings]] to customize it to your needs. This page contains commandline examples and its output.
 
 ### Example minimal settings
 ```
