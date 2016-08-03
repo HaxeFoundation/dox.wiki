@@ -18,7 +18,3 @@ Dox allows to theme your API documentation.
 
 * [[Default theme examples]]
 * [[Custom themes]]
-
----
-
-Continue reading: [[Generating documentation XML files using Haxe]]
