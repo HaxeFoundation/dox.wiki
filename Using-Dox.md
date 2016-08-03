@@ -93,11 +93,8 @@ The `default` theme has some settings/defines:
 |---|---|
 | `-D version` | Sets the version of the documentation |
 | `-D source-path` | Sets the view-source button path, example: `https://github.com/HaxeFoundation/haxe/blob/development/std/` |
-
-## Custom theme creation
-Use the `-theme` to use a different theme. You can look at the [default theme](https://github.com/HaxeFoundation/dox/tree/master/themes/default) to see how to modify to your needs.
-
-If you want to use a custom setting/define in the theme:
-```
-<div ::cond api.isDefined("my_setting")::>This is my setting: ::api.getValue('my_setting')::</div>
-```
+| `themeColor` | sets the background color of header/footer - default value 0xFAFAFA |
+| `textColor` | sets the text color of header/footer  - defaults to a contrasting color to the themeColor |
+| `website` | url to website for logo and footer. defaults to the root path in some cases |
+| `logo` | path to image. if not provided no logo is shown |
+| `description` | A paragraph at the landing page / toplevel package view |
