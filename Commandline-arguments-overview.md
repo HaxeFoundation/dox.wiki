@@ -22,10 +22,10 @@ The `default` theme has some settings/defines:
 |---|---|
 | `-D version` | Sets the version of the documentation |
 | `-D source-path` | Sets the view-source button path, example: `https://github.com/HaxeFoundation/haxe/blob/development/std/` |
-| `themeColor` | sets the background color of header/footer - default value 0xFAFAFA |
-| `textColor` | sets the text color of header/footer  - defaults to a contrasting color to the themeColor |
-| `website` | url to website for logo and footer. defaults to the root path in some cases |
-| `logo` | path to image. if not provided no logo is shown |
-| `description` | A paragraph at the landing page / toplevel package view |
+| `-D themeColor` | sets the background color of header/footer - default value 0xFAFAFA |
+| `-D textColor` | sets the text color of header/footer  - defaults to a contrasting color to the themeColor |
+| `-D website` | url to website for logo and footer. defaults to the root path in some cases |
+| `-D logo` | path to image. if not provided no logo is shown |
+| `-D description` | A paragraph at the landing page / toplevel package view |
 
 Using these settings allows to style the API documentation very easily. Check out the [[Default theme examples]].
