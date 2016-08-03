@@ -23,3 +23,5 @@ A typical HXML file to generate documentation may look like this:
 -xml bin/flash.xml
 -swf dummy.swf
 ```
+
+Continue reading: [[Generating HTML documentation using Dox]]
