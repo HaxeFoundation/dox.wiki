@@ -25,3 +25,5 @@ The `default` theme has some settings/defines:
 | `website` | url to website for logo and footer. defaults to the root path in some cases |
 | `logo` | path to image. if not provided no logo is shown |
 | `description` | A paragraph at the landing page / toplevel package view |
+
+Using these settings allows to style the API documentation very easily. Check out the [[Default theme examples]].
