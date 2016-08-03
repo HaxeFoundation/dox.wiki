@@ -14,6 +14,8 @@ Dox has several command line arguments and prints its usage options by running `
 | `-theme` | Set the theme name or path |
 | `-D`, `--define` | Defines key = value |
 
+### Default theme settings
+
 The `default` theme has some settings/defines:
 
 | Define | description |
