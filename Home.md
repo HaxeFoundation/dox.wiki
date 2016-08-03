@@ -1,5 +1,4 @@
-Overview
---------
+
 > Dox is a commandline tool. Check out the [[Commandline arguments overview]]
 
 Generating documentation is a three-step process:
