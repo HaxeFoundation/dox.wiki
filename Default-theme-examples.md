@@ -32,3 +32,7 @@
 ```
 ![image](https://cloud.githubusercontent.com/assets/576184/17349491/8d230e8c-591e-11e6-8a01-5fa3d0eb5062.png)
 ![image](https://cloud.githubusercontent.com/assets/576184/17349497/9f86396e-591e-11e6-918d-b55fbb5bad1c.png)
+
+---
+
+If these settings are not enough you might want to use/create [[Custom themes]].
