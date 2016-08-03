@@ -23,13 +23,13 @@ To link correctly to a resource correctly, use the `config.rootPath` in the temp
 
     <img src="::api.config.rootPath::images/myImage.jpg" />
 
-## Editing templates
+### Editing templates
 
 All templates are .mtt files which are [templo](https://github.com/ncannasse/templo) templates. Templates contain expressions delimited by `:: ::` just like the [`haxe.Template`](https://haxe.org/manual/std-template.html) syntax.
 
 Check out the templo template syntax here: https://github.com/ncannasse/templo
 
-## Using custom defines in template
+### Using custom defines in template
 
 If you want to use a custom setting/define in the theme:
 ```
