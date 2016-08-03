@@ -1,5 +1,5 @@
 
-# Example minimal settings
+## Example minimal settings
 ```
 -cmd haxelib run dox -i bin/xml -o bin/api-minimal
 ```
@@ -12,7 +12,7 @@
 
 .
 
-# Example basic settings - themeColor and title
+## Example basic settings - themeColor and title
 ```
 -cmd haxelib run dox -i bin/xml -o bin/api-basic -D title "Great API documentation" -D themeColor 0x1294f6
 ```
@@ -26,7 +26,7 @@
 
 .
 
-# Example - themeColor, textColor, title, website and logo
+## Example - themeColor, textColor, title, website and logo
 ```
 -cmd haxelib run dox -i bin/xml -o bin/api-advanced --title "Great API documentation" -D version "1.0.0 beta" -D website "http://haxe.org" -D logo "https://placehold.it/300x75/3c4db7" -D themeColor 0x1294F6 -D textColor 0x9BF1FB -D description "Just a perfect day to learn all about this framework!" -D source-path https://github.com/HaxeFoundation/haxe/blob/development/std/ -ex my.secret.pack
 ```
