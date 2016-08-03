@@ -1,1 +1,1 @@
-[[This page has moved|Home]]
+[[Sorry, this page has been moved|Home]].
