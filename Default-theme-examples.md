@@ -1,15 +1,15 @@
 The default theme has some [[arguments|Commandline-arguments-overview#default-theme-settings]] to customize it to your needs. This page contains commandline examples and its output.
 
-### Example minimal settings
+### Example - no settings
 ```
 -cmd haxelib run dox -i bin/xml -o bin/api-minimal
 ```
 ![image](https://cloud.githubusercontent.com/assets/576184/17349508/bf57910c-591e-11e6-8c9a-0299772a59ac.png)
 
 
-### Example basic settings - themeColor and title
+### Example - themeColor and title
 ```
--cmd haxelib run dox -i bin/xml -o bin/api-basic -D title "Great API documentation" -D themeColor 0x1294f6
+-cmd haxelib run dox -i bin/xml -o bin/api-basic --title "API documentation" -D themeColor 0x1294f6
 ```
 ![image](https://cloud.githubusercontent.com/assets/576184/17349515/da6adefe-591e-11e6-9ea0-06b7d82bed3b.png)
 
