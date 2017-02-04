@@ -36,7 +36,7 @@ Dox supports github-flavored markdown using haxe-markdown (https://github.com/dp
 
 ## Hiding / showing fields
 
-By default, all public classes/fields/functions are shown. 
+By default, all public types/fields/functions are shown. 
 
 To hide public types or fields from dox, use the metadata `@:dox(hide)`:
 ```haxe
