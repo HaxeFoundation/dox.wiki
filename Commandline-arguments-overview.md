@@ -2,7 +2,7 @@ Dox has several command line arguments and prints its usage options by running `
 
 | Argument | Expected value | description |
 |---|---|---|
-| `-o`, `--output-path` | path | Set the output path for generated pages |
+| `-o`, `--output-path` | path | Set the output path for generated pages (directory or a .zip file) |
 | `-i`, `--input-path` | path | Set the xml input path (file names correspond to platform names) |
 | `-t`, `--template-path` | path | Add template directory |
 | `-res`, `--resource-path` | dir | Add a resource directory whose contents are copied to the output directory |
