@@ -42,7 +42,18 @@ The documentation block comment syntax can optionally end with `*/` rather than 
  */
 ~~~
 
-Dox supports github-flavored markdown using haxe-markdown (https://github.com/dpeek/haxe-markdown) in these text blocks. Check out https://help.github.com/articles/github-flavored-markdown for details on the supported markdown format. There is also limited support for Javadoc-style `@param` annotations. This markdown rendering can be disabled with `--no-markdown`.
+Dox supports github-flavored markdown using [haxe-markdown](https://github.com/dpeek/haxe-markdown) in these text blocks. Check [this article](https://help.github.com/articles/github-flavored-markdown) for more details on the supported markdown format. This markdown rendering can be disabled with `--no-markdown`.
+
+There is also support for some Javadoc-style annotations:
+
+- `@param`
+- `@exception` / `@throws`
+- `@deprecated`
+- `@return` / `@returns`
+- `@since`
+- `@default`
+- `@see`
+- `@event`
 
 ## Hiding / showing fields
 
