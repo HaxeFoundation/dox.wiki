@@ -21,7 +21,7 @@ class YourClass {
 
 
     /**
-        This function serves as a javadoc-styled documentation example.
+        This function serves as a Javadoc-styled documentation example.
 
         @param  url  an absolute URL giving the base location of the image
         @param  name the location of the image, relative to the url argument
@@ -42,7 +42,7 @@ The documentation block comment syntax can optionally end with `*/` rather than 
  */
 ~~~
 
-Dox supports github-flavored markdown using [haxe-markdown](https://github.com/dpeek/haxe-markdown) in these text blocks. Check [this article](https://help.github.com/articles/github-flavored-markdown) for more details on the supported markdown format. This markdown rendering can be disabled with `--no-markdown`.
+Dox supports [GitHub-flavored markdown](https://guides.github.com/features/mastering-markdown/) using [haxe-markdown](https://github.com/dpeek/haxe-markdown) in these text blocks. This markdown rendering can be disabled with `--no-markdown`.
 
 There is also support for some Javadoc-style annotations:
 
