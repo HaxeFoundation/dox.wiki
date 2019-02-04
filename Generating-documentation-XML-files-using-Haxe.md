@@ -8,7 +8,7 @@ If the library can be used on multiple Haxe targets with subtle differences (suc
 
 A typical HXML file to generate documentation may look like this:
 
-```
+```hxml
 -cp src
 -D doc-gen
 --macro include('pack')
