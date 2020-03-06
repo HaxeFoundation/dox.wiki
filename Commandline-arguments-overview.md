@@ -8,6 +8,7 @@ Dox has several command line arguments and prints its usage options by running `
 | `-res`, `--resource-path` | dir | Add a resource directory whose contents are copied to the output directory |
 | `-in`, `--include` | regex |  Add a path include filter |
 | `-ex`, `--exclude` | regex  | Add a path exclude filter |
+| `--include-private` |   | Include private fields and types |
 | `--title` | name | Set the page main title |
 | `--toplevel-package` | dot path | Set the package which serves as top-level |
 | `--no-markdown` |   | Disables the markdown rendering |
