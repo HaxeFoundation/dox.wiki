@@ -1,8 +1,7 @@
-Dox currently has a non-automated test. Run `haxe test.hxml` or execute the steps individually:
+Dox currently has a non-automated test:
 
-	haxe gen-test.hxml
-	haxe pages.hxml
-	cd bin/pages
-	nekotools server
+```
+haxe --run Make xml pages server
+```
 
-Open `localhost:2000` in your browser and navigate to the types defined in `test/TestClass.hx` (`TestClass`, `TestTypeDef` etc..) to check whether the output looks as expected.
+Open `localhost:2000` in your browser and navigate to the types defined in `test/dox/DoxTest.hx` (`TestClass`, `TestTypeDef` etc..) to check whether the output looks as expected.
